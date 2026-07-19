@@ -1,0 +1,5 @@
+[config]
+# Workspace-level request runner configurations.
+# Timeout in milliseconds, request retries, delay, etc.
+# timeout_ms = 5000
+# max_retries = 3

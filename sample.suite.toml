@@ -1,0 +1,9 @@
+[suite]
+name = "Workspace Workflow Suite"
+description = "Global ordered execution suite for all workspace request workflows."
+ordered = true
+
+requests = [
+    # Add paths to your requests or modular collection suites here, e.g.:
+    # "auth/auth.suite.toml"
+]
