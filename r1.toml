@@ -1,3 +1,7 @@
 [request]
 method = "GET"
-url = "{{base_url}}/ping"
+url = "{{base_url}}/api/v1/public/randomusers?page=1&limit=10"
+
+[params]
+page = "1"
+limit = "10"
